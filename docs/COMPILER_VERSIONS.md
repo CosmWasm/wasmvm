@@ -63,6 +63,6 @@ We currently use the following version:
 
 | Type                     | Rust version | Note                              |
 | ------------------------ | ------------ | --------------------------------- |
-| Production Rust compiler | 1.96.0       | Builders version 0105             |
-| Min Rust compiler        | 1.96.0       | Supports builder versions >= 0105 |
-| Tooling Rust compiler    | 1.96.0       |                                   |
+| Production Rust compiler | 1.99.0       | Builders version 0106             |
+| Min Rust compiler        | 1.99.0       | Supports builder versions >= 0106 |
+| Tooling Rust compiler    | 1.99.0       |                                   |
