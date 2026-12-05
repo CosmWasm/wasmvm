@@ -1,5 +1,5 @@
 # Builds the Rust library libwasmvm
-BUILDERS_PREFIX := ghcr.io/cosmwasm/libwasmvm-builder:0105
+BUILDERS_PREFIX := ghcr.io/cosmwasm/libwasmvm-builder:0106
 # Contains a full Go dev environment including CGO support in order to run Go tests on the built shared library
 # This image is currently not published.
 ALPINE_TESTER := cosmwasm/alpine-tester:local
