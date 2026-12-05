@@ -24,6 +24,10 @@ See those repos for all available versions of the builder images.
 
 **Unreleased**
 
+**Version 0106:**
+
+- Update Rust to 1.99.0.
+
 **Version 0105:**
 
 - Update Rust to 1.96.0.

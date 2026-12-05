@@ -6,6 +6,13 @@ This format is based on [Keep a Changelog], and the project adheres to [Semantic
 
 (empty)
 
+## [2.2.11] - 2026-12-05
+
+### Changed
+
+- Bump cosmwasm to version 2.2.12 [CHANGELOG.md](https://github.com/CosmWasm/cosmwasm/blob/v2.2.12/CHANGELOG.md)
+- Update Rust to 1.99.0 and the builder images to version 0106
+
 ## [2.2.10] - 2026-10-08
 
 ### Changed
@@ -1613,7 +1620,8 @@ This format is based on [Keep a Changelog], and the project adheres to [Semantic
 [0x16e8e0a]: https://github.com/CosmWasm/wasmvm/commit/16e8e0a7648823ab0c060aadf60f75236af168e5
 [0x4ff2a3c]: https://github.com/CosmWasm/wasmvm/commit/4ff2a3cadfd01b8bd245e82dc9a1d964d2315f88
 
-[Unreleased]: https://github.com/CosmWasm/wasmvm/compare/v2.2.10...HEAD
+[Unreleased]: https://github.com/CosmWasm/wasmvm/compare/v2.2.11...HEAD
+[2.2.11]: https://github.com/CosmWasm/wasmvm/compare/v2.2.10...v2.2.11
 [2.2.10]: https://github.com/CosmWasm/wasmvm/compare/v2.2.9...v2.2.10
 [2.2.9]: https://github.com/CosmWasm/wasmvm/compare/v2.2.8...v2.2.9
 [2.2.8]: https://github.com/CosmWasm/wasmvm/compare/v2.2.7...v2.2.8
