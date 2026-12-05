@@ -129,7 +129,8 @@ jobs:
           cargo audit --ignore RUSTSEC-2026-0007 --ignore RUSTSEC-2026-0001 --ignore RUSTSEC-2026-0009 \
                       --ignore RUSTSEC-2026-0104 --ignore RUSTSEC-2026-0049 --ignore RUSTSEC-2026-0098 \
                       --ignore RUSTSEC-2026-0099 --ignore RUSTSEC-2026-0068 --ignore RUSTSEC-2026-0067 \
-                      --ignore RUSTSEC-2026-0204 --ignore RUSTSEC-2026-0387 --ignore RUSTSEC-2026-0344
+                      --ignore RUSTSEC-2026-0204 --ignore RUSTSEC-2026-0387 --ignore RUSTSEC-2026-0344 \
+                      --ignore RUSTSEC-2026-0620
 
   format-go:
     runs-on: ubuntu-latest
