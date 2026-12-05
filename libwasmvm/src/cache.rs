@@ -224,9 +224,12 @@ fn do_sync_pinned_codes(
         .ok_or_else(|| Error::unset_arg(CHECKSUMS_ARG))?
         .into();
     let checksums: Vec<Checksum> = checksums
-        .chunks_exact(32)
-        .map(|checksum| checksum.try_into())
-        .collect::<Result<_, _>>()?;
+        .as_chunks::<32>()
+        .0
+        .iter()
+        .copied()
+        .map(Checksum::from)
+        .collect();
     cache.sync_pinned_codes(&checksums)?;
     Ok(())
 }
