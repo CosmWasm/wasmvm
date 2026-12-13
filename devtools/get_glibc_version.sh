@@ -10,5 +10,5 @@ fi
 
 for file in "${files[@]}"; do
   echo "Required glibc versions in $file:"
-  objdump -T "$file" | grep GLIBC | sed 's/.*GLIBC_\([.0-9]*\).*/\1/g' | sort -V -u
+  objdump -T "$file" | sed -n 's/.*GLIBC_\([0-9][.0-9]*\).*/\1/p' | sort -V -u
 done
